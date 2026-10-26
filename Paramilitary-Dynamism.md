@@ -26,10 +26,10 @@ Events: No more basic loyalty checks, like in march or movie. Instead, sum of re
 
 Progress bar:
 
-Pre-civil-war (Weight 15): 90%
-Civil-war (Weight 15): 85%
-Post-civil-war (Weight 10, but discounted bc low priority): 0%
-Post-event (Weight 10): 30%
-Existing cards (Weight 5): 0%
-Events (Weight 5): 0%
-Overall: 55% completed
+Pre-civil-war (Weight 25): 90%
+Civil-war (Weight 25): 85%
+Post-civil-war (Weight 25, but discounted bc low priority): 0%
+Post-event (Weight 15): 30%
+Cards (Weight 15): 0%
+New Events (Weight 20): 40%
+Overall: 56.25%
