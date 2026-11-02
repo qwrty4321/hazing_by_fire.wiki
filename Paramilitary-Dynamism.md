@@ -26,7 +26,7 @@ Events: No more basic loyalty checks, like in march or movie. Instead, sum of re
 
 Progress bar:
 
-Pre-civil-war (Weight 25): 90%
+Pre-civil-war (Weight 25): 95%
 
 Civil-war (Weight 25): 85%
 
@@ -38,4 +38,4 @@ Cards (Weight 15): 0%
 
 New Events (Weight 20): 40%
 
-Overall: 57.25%
+Overall: 58.5%
