@@ -38,4 +38,4 @@ Cards (Weight 15): 0%
 
 New Events (Weight 20): 40%
 
-Overall: 56.25%
+Overall: 57.25%
