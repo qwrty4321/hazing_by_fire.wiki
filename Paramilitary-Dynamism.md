@@ -32,10 +32,10 @@ Civil-war (Weight 25): 85%
 
 Post-civil-war (Weight 25, but discounted bc low priority): 0%
 
-Post-event (Weight 15): 30%
+Post-event (Weight 15): 60%
 
 Cards (Weight 15): 30%
 
 New Events (Weight 20): 40%
 
-Overall: 63%
+Overall: 67.5%
